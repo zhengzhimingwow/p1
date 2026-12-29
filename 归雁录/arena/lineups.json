@@ -1,0 +1,102 @@
+{
+  "left": [
+    {
+      "hero": "H02",
+      "slots": [
+        "S04",
+        "S10",
+        "S19",
+        "S25",
+        "S27"
+      ],
+      "alt": false,
+      "variants": []
+    },
+    {
+      "hero": "H01",
+      "slots": [
+        "S01",
+        "S14",
+        "S17",
+        "S31",
+        "S26"
+      ],
+      "alt": false,
+      "variants": []
+    },
+    {
+      "hero": "H04",
+      "slots": [
+        "S02",
+        "S11",
+        "S22",
+        "S28",
+        "S36"
+      ],
+      "alt": false,
+      "variants": []
+    },
+    {
+      "hero": "H03",
+      "slots": [
+        "S05",
+        "S12",
+        "S21",
+        "S29",
+        "S38"
+      ],
+      "alt": false,
+      "variants": []
+    }
+  ],
+  "right": [
+    {
+      "hero": "H06",
+      "slots": [
+        "S04",
+        "S13",
+        "S18",
+        "S35",
+        "S27"
+      ],
+      "alt": false,
+      "variants": []
+    },
+    {
+      "hero": "H05",
+      "slots": [
+        "S03",
+        "S11",
+        "S17",
+        "S28",
+        "S31"
+      ],
+      "alt": false,
+      "variants": []
+    },
+    {
+      "hero": "H07",
+      "slots": [
+        "S06",
+        "S09",
+        "S20",
+        "S32",
+        "S30"
+      ],
+      "alt": false,
+      "variants": []
+    },
+    {
+      "hero": "H08",
+      "slots": [
+        "S07",
+        "S12",
+        "S22",
+        "S29",
+        "S40"
+      ],
+      "alt": false,
+      "variants": []
+    }
+  ]
+}

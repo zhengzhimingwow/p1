@@ -1,0 +1,528 @@
+[
+  {
+    "id": "E00",
+    "name": "渡口断后",
+    "opponents": [
+      {
+        "template": "H05",
+        "books": [
+          "S03"
+        ],
+        "person": "H05"
+      }
+    ]
+  },
+  {
+    "id": "E01",
+    "name": "镇上擂台",
+    "opponents": [
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": "H08"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "name": "林中试刀",
+    "opponents": [
+      {
+        "template": "H04",
+        "books": [
+          "S02"
+        ],
+        "person": null
+      },
+      {
+        "template": "H05",
+        "books": [
+          "S03"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "name": "芦荡救船",
+    "opponents": [
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": "H10"
+      },
+      {
+        "template": "H11",
+        "books": [
+          "S02"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "name": "古寺问拳",
+    "opponents": [
+      {
+        "template": "H06",
+        "books": [
+          "S04",
+          "S13"
+        ],
+        "person": "H06"
+      },
+      {
+        "template": "H02",
+        "books": [
+          "S01"
+        ],
+        "person": null
+      },
+      {
+        "template": "H03",
+        "books": [
+          "S05"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "name": "药庐试毒",
+    "opponents": [
+      {
+        "template": "H07",
+        "books": [
+          "S06",
+          "S32"
+        ],
+        "person": "H07"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S04"
+        ],
+        "person": null
+      },
+      {
+        "template": "H03",
+        "books": [
+          "S05",
+          "S12"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "name": "剑院试剑",
+    "opponents": [
+      {
+        "template": "H09",
+        "books": [
+          "S01",
+          "S14"
+        ],
+        "person": "H09"
+      },
+      {
+        "template": "H04",
+        "books": [
+          "S02",
+          "S17"
+        ],
+        "person": null
+      },
+      {
+        "template": "H01",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "name": "水寨谈判",
+    "opponents": [
+      {
+        "template": "H11",
+        "books": [
+          "S08",
+          "S11"
+        ],
+        "person": "H11"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S04",
+          "S40"
+        ],
+        "person": null
+      },
+      {
+        "template": "H04",
+        "books": [
+          "S02"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07",
+          "S29"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "name": "山门",
+    "opponents": [
+      {
+        "template": "H12",
+        "books": [
+          "S02"
+        ],
+        "person": null
+      },
+      {
+        "template": "H05",
+        "books": [
+          "S03"
+        ],
+        "person": null
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "name": "寨主",
+    "opponents": [
+      {
+        "template": "H12",
+        "books": [
+          "S02",
+          "S16",
+          "S39"
+        ],
+        "person": "H12"
+      },
+      {
+        "template": "H06",
+        "books": [
+          "S04",
+          "S13",
+          "S35"
+        ],
+        "person": null
+      },
+      {
+        "template": "H07",
+        "books": [
+          "S06",
+          "S32"
+        ],
+        "person": null
+      },
+      {
+        "template": "H05",
+        "books": [
+          "S03",
+          "S19"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "name": "山寨回访",
+    "opponents": [
+      {
+        "template": "H12",
+        "books": [
+          "S02",
+          "S09"
+        ],
+        "person": "H12"
+      },
+      {
+        "template": "H11",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      },
+      {
+        "template": "H06",
+        "books": [
+          "S04"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E11",
+    "name": "闻七再会",
+    "opponents": [
+      {
+        "template": "H05",
+        "books": [
+          "S03"
+        ],
+        "person": "H05"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E12",
+    "name": "闻七再会·学艺",
+    "opponents": [
+      {
+        "template": "H05",
+        "books": [
+          "S03",
+          "S33"
+        ],
+        "person": "H05"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E13",
+    "name": "渡口守船",
+    "opponents": [
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H05",
+        "books": [
+          "S03"
+        ],
+        "person": null
+      },
+      {
+        "template": "H04",
+        "books": [
+          "S02"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E14",
+    "name": "演武·连环",
+    "opponents": [
+      {
+        "template": "H02",
+        "books": [
+          "S04",
+          "S25"
+        ],
+        "person": null
+      },
+      {
+        "template": "H04",
+        "books": [
+          "S02",
+          "S28"
+        ],
+        "person": null
+      },
+      {
+        "template": "H03",
+        "books": [
+          "S05",
+          "S12"
+        ],
+        "person": null
+      },
+      {
+        "template": "H01",
+        "books": [
+          "S01",
+          "S14"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E15",
+    "name": "演武·毒潮",
+    "opponents": [
+      {
+        "template": "H07",
+        "books": [
+          "S06",
+          "S32"
+        ],
+        "person": null
+      },
+      {
+        "template": "H06",
+        "books": [
+          "S04",
+          "S13"
+        ],
+        "person": null
+      },
+      {
+        "template": "H03",
+        "books": [
+          "S05",
+          "S12"
+        ],
+        "person": null
+      },
+      {
+        "template": "H11",
+        "books": [
+          "S08",
+          "S30"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E16",
+    "name": "闻七再会·护身",
+    "opponents": [
+      {
+        "template": "H05",
+        "books": [
+          "S03",
+          "S13"
+        ],
+        "person": "H05"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      }
+    ]
+  },
+  {
+    "id": "E17",
+    "name": "闻七再会·避刀",
+    "opponents": [
+      {
+        "template": "H05",
+        "books": [
+          "S03",
+          "S21"
+        ],
+        "person": "H05"
+      },
+      {
+        "template": "H10",
+        "books": [
+          "S08"
+        ],
+        "person": null
+      },
+      {
+        "template": "H08",
+        "books": [
+          "S07"
+        ],
+        "person": null
+      }
+    ]
+  }
+]

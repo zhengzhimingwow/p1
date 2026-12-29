@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>归雁录 · 青溪演武堂</title>
+<meta name="theme-color" content="#123832">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4eddd;color:#163c35;font:16px/1.5 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,[tabindex]:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cf8538;outline-offset:2px}
+.portrait,.bookIcon{display:inline-block;aspect-ratio:1;flex-shrink:0;background-repeat:no-repeat}
+.portrait{background-image:url('../art/atlas.png');background-size:400% 300%}
+.bookIcon{background-image:url('../art/books.png');background-size:800% 500%}
+.paperScene{background:linear-gradient(100deg,rgba(251,247,233,.45),rgba(237,237,217,.4)),url('../art/cover.png') center / cover fixed}
+.arenaScene{background:#163e39 url('../art/arena.png') center / cover no-repeat}
+:root{color-scheme:light}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}}
+</style>
+<link rel="stylesheet" href="./art.css">
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+import { startArena } from './app.mjs';
+const [heroes,books,teams]=await Promise.all(['../data/heroes.json','../data/books.json','./lineups.json'].map(u=>fetch(u).then(r=>r.json())));
+startArena(document.getElementById('root'),{heroes,books,...teams});
+</script></body></html>

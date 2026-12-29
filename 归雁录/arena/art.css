@@ -1,0 +1,179 @@
+/* 青溪卷 · 头像和武学图集从左上角向右编号，保留原始图文件。 */
+.portrait{background-position:calc(mod(var(--tile), 4) * 100% / 3) calc(round(down, calc(var(--tile) / 4), 1) * 50%)}
+.bookIcon{background-position:calc(mod(var(--tile), 8) * 100% / 7) calc(round(down, calc(var(--tile) / 8), 1) * 25%)}
+
+/* 视觉验收版：黛色页眉、浅纸卡和朱砂印，减少细框。 */
+#root .gyl-ed{
+ --line:rgba(96,76,43,.17);--line-strong:rgba(96,76,43,.28);--paper:#fff9e9;
+ --font-title:"STKaiti","KaiTi","STSong","SimSun",serif;
+}
+#root .gyl-ed-header{background:linear-gradient(106deg,#102f2f,#1e5043 55%,#113734);border-bottom:2px solid #b18a55;color:#f9ebd2;box-shadow:0 3px 10px #0a30261a}
+#root .gyl-ed-title{color:#fff7dd;font-size:24px;letter-spacing:3px}
+#root .gyl-ed-seal{background:#a53721;border:1px solid #de926a;color:#ffefd4}
+#root .gyl-ed-subtitle{display:none}
+#root .gyl-ed-header .gyl-ed-btn{color:#fff6dd;border-color:#f4dfb74a;background:transparent;font-weight:500}
+#root .gyl-ed-header .gyl-ed-btn:hover{background:#f4dfb71f}
+#root .gyl-ed-fight-btn{background:#aa3c25;border:1px solid #e4a66f;box-shadow:inset 0 0 0 2px #732f24;color:#fff5db}
+#root .gyl-ed-side-switch{border:1px solid #d4bd8d55;background:#092920}
+#root .gyl-ed-side-btn{color:#e8dbc0}
+#root .gyl-ed-side-btn.is-active{color:#173732;background:#ebd5a9}
+#root .gyl-ed-side-btn.is-right.is-active{color:#fff7ed;background:#9c3825}
+#root .gyl-ed-panel{background:rgba(255,251,241,.93);box-shadow:0 6px 22px #54361614;border-color:#987f5f55;border-radius:5px;overflow:clip}
+#root .gyl-ed-panel-head{background:linear-gradient(98deg,#e8e3cd,#f5efdf);border-bottom-color:#b4a57d5e}
+#root .gyl-ed-panel-title{font-size:19px;letter-spacing:1px}
+#root .gyl-ed-hero-card{background:#fffaf02b;border-color:transparent;border-bottom-color:#aa865748}
+#root .gyl-ed-hero-card.is-selected{border-color:#c7a05c94;border-left-color:#a6311d;background:linear-gradient(95deg,#f5e6c9,#fffaf0);box-shadow:none}
+#root .gyl-ed-hero-name,#root .gyl-ed-book-name{font-size:18px}
+#root .gyl-ed .gyl-ed-tag{border:none;padding:3px 6px;border-radius:3px;line-height:1.1}
+#root .gyl-ed-hero-actions{border-top:0;padding:0}
+#root .gyl-ed-hero-actions button{background:transparent;border-color:#93734c40}
+#root .gyl-ed-artframe{border:none;padding:0;box-shadow:none}
+#root .gyl-ed-hero-card .portrait{height:64px;width:64px}
+#root .gyl-ed-stat-box{background:none;border-width:0 0 0 1px}
+#root .gyl-ed-stat-val{font-size:20px}
+#root .gyl-ed-stat-label{font-size:13px;color:#5d665e}
+#root .gyl-ed-hero-title-group>.gyl-ed-tag:not(.gyl-ed-tag-pine){display:none}
+#root .gyl-ed-book-line,#root .gyl-ed-slot-effect{font-size:13px}
+#root .gyl-ed-talent-card:not(.is-active){background-color:#f6f2e9}
+#root .gyl-ed-talent-card.is-active{background:#e0ebde;border-color:#47806c}
+#root .gyl-ed-book-card{background:#fffcf4;border-color:#c0ac874d;border-left:3px solid #ba986555;border-radius:0 4px 4px 0}
+#root .gyl-ed-book-card:hover{background:#f4efdf;border-left-color:#286557}
+#root .gyl-ed-slot-card:not(.is-selected){background:#f8f4e9}
+#root .gyl-ed-slot-card.is-selected{background:#fcf0d6}
+#root .gyl-ed-input-inline{font-size:14px}
+#root .gyl-ed-btn-sm{font-size:13px}
+#root .gyr-root .gyr-stage{background-position:center center}
+#root .gyr-root .portrait{border-radius:3px}
+@media(min-width:1100px){
+ #root .gyl-ed-main{gap:16px;padding:14px 20px;grid-template-columns:minmax(245px,21fr) minmax(394px,38fr) minmax(385px,41fr)}
+ #root .gyl-ed-book-list{scrollbar-width:thin;scrollbar-color:#b79d70 transparent;max-height:calc(100dvh - 355px)}
+ #root .gyl-ed-panel-sub{font-size:12px}
+}
+@media(max-width:760px){
+ #root .gyl-ed-title{font-size:18px;letter-spacing:1px}
+ #root .gyl-ed-header{padding:7px 9px;gap:6px}
+ #root .gyl-ed .gyl-ed-hero-card .portrait{width:55px;height:55px}
+}
+#root .gyl-ed{min-height:100dvh;overflow:clip visible}
+#root .gyl-ed-veil{background:linear-gradient(0deg,rgba(246,239,220,.25),rgba(246,239,220,.45))}
+#root .gyl-ed [data-hero-index],#root .gyl-ed [data-slot],#root .gyl-ed [data-book]{scroll-margin-block:94px 15px}
+#root .gyr-modal .gyr-log-text{font-size:14px;line-height:1.65}
+@media(min-width:1100px) and (max-height:800px){
+ #root .gyl-ed-main{padding:10px 18px}
+ #root .gyl-ed-slot-card{padding:6px 9px;gap:4px}
+ #root .gyl-ed-slots-grid{gap:6px}
+ #root .gyl-ed-panel-head{padding:7px 12px}
+ #root .gyl-ed-section-bar{margin-bottom:4px}
+ #root .gyl-ed-talent-card{padding:6px 9px}
+}
+@media(min-width:1100px) and (max-width:1120px){#root .gyl-ed-books-panel{grid-column:auto}}
+@media(max-width:760px){
+ #root .gyl-ed-header{position:static}
+ #root .gyl-ed-mobile-bar {box-shadow:0 4px 10px #1c392a20}
+ #root .gyl-ed-mobile-tabs button{min-height:36px}
+ #root .gyl-ed .gyl-ed-book-list{max-height:none;overflow:visible}
+ #root .gyr-root .gyr-modal-backdrop{padding:6px}
+ #root .gyr-root .gyr-modal{max-height:96dvh}
+ #root .gyr-root .gyr-modal-head,#root .gyr-root .gyr-modal-foot{padding:7px 10px}
+ #root .gyr-root .gyr-modal-title{font-size:15px;letter-spacing:.5px}
+ #root .gyr-root .gyr-summary-cards{gap:4px}
+ #root .gyr-root .gyr-summary-card{padding:4px 6px}
+ #root .gyr-root .gyr-modal-body{padding:8px}
+}
+@media(max-width:540px) and (min-height:745px){
+ #root .gyr-root .gyr-team-col{gap:clamp(8px,1.7dvh,18px);margin-top:3dvh}
+ #root .gyr-root .gyr-fighter{min-height:clamp(65px,9dvh,82px);padding-inline:4px}
+ #root .gyr-root .gyr-portrait-frame{width:clamp(44px,13.5vw,60px);height:clamp(44px,13.5vw,60px)}
+}
+@media(min-width:1150px) and (min-height:760px){
+ #root .gyr-root .gyr-team-col{gap:13px}
+ #root .gyr-root .gyr-portrait-frame{width:82px;height:82px}
+}
+
+/* 演武场：中间留给走位，两侧保留可点选的状态栏。 */
+#root .gyr-root .gyr-stage{display:block;position:relative;min-height:450px;flex:1 1 auto;isolation:isolate;overflow:hidden;padding:0;background-size:100% 100%}
+#root .gyr-stage::before{background:linear-gradient(90deg,#07181470,transparent 26% 74%,#24140f70),linear-gradient(#170d0766,transparent 24% 80%,#160f0a66)}
+#root .yun-stage{position:absolute;display:block;inset:0;width:100%;height:100%;z-index:2;touch-action:manipulation}
+#root .gyr-root .gyr-team-col{position:absolute;top:50%;transform:translateY(-50%);margin:0;width:clamp(146px,16.4vw,302px);gap:clamp(6px,1.5vh,16px)}
+#root .gyr-team-col.is-left{left:1%;--faction:#70edd4;--ink:#092f2ced}
+#root .gyr-team-col.is-right{right:1%;--faction:#ffab8d;--ink:#441e17ee}
+#root .gyr-root .gyr-team-banner{color:var(--faction);background:var(--ink);border:1px solid #e1bd8477;font-size:14px}
+#root .gyr-team-col .gyr-fighter-wrap[data-pos]{transform:none}
+#root .gyr-team-col .gyr-fighter{padding:6px;gap:7px;min-height:0;border:1px solid #c6ac7e9c;border-radius:3px;color:#fff6d9;background:linear-gradient(100deg,var(--ink),#171b18df);box-shadow:0 4px 9px #1d100b40;transform:none;animation:none}
+#root .gyr-team-col .gyr-fighter.is-right{background:linear-gradient(-100deg,var(--ink),#201a17dd)}
+#root .gyr-team-col .gyr-fighter:hover,#root .gyr-team-col .gyr-fighter.is-acting,#root .gyr-team-col .gyr-fighter.is-guarding{border-color:#ffe49b;box-shadow:0 0 12px #ffdc78cc,inset 0 0 12px #facf5c70}
+#root .gyr-fighter.is-hit .gyr-portrait-frame{border-color:#ff6141;filter:sepia(.45) brightness(1.35)}
+#root .gyr-root .gyr-portrait-frame{width:clamp(40px,4.45vw,78px);height:auto;aspect-ratio:1}
+#root .gyr-f-body{gap:3px}
+#root .gyr-f-name{font-size:clamp(14px,1.15vw,19px);letter-spacing:1px;color:#fff5d8}
+#root .gyr-f-spd{color:#e5d2af;font-size:11px}
+#root .gyr-f-role,#root .gyr-tag-calm{display:none}
+#root .gyr-status-row{min-height:16px;gap:2px}
+#root .gyr-status-row>span{font-size:10px}
+#root .gyr-hp-track{background:#0c1411;height:15px;border-color:#b7a6857a}
+#root .gyr-hp-text{font-size:11px;color:#fff;text-shadow:0 1px 2px #090e0e}
+#root .gyr-root .gyr-center-vista{position:absolute;top:3%;left:19%;width:62%;height:auto;padding:0;min-height:0;z-index:3}
+#root .gyr-clash-ribbon{padding:9px 15px;max-width:640px;pointer-events:none;background:linear-gradient(90deg,transparent,#131c19e6 14% 86%,transparent);border:none;box-shadow:none;border-image:linear-gradient(90deg,transparent,#e6b870,transparent) 1;border-block:1px solid}
+#root .gyr-clash-title{font:700 clamp(16px,1.5vw,26px)/1.5 KaiTi,STKaiti,SimSun,serif;color:#ffe2a3}
+#root .gyr-clash-sub{color:#fff5dc;font-size:clamp(13px,1vw,17px);line-height:1.5;white-space:normal}
+#root .gyr-header,#root .gyr-dock{background:linear-gradient(95deg,#0c2928,#173d36 45%,#0b2423)}
+#root .gyr-dock .gyr-frame-note,#root .gyr-header [aria-pressed=true]{color:#ffe2a3}
+#root .gyr-dock .gyr-timeline{background:#fff3ca33}
+#root .gyr-dock .gyr-timeline-fill{background:linear-gradient(90deg,#b58644,#f7d389)}
+#root .gyr-dock .gyr-speed-seg{background:#112c27}
+#root .gyr-dock .gyr-speed-btn{color:#e7ddc8}
+#root .gyr-dock .gyr-speed-btn.is-active{background:#ebcd94;color:#172b25}
+@media(max-width:1090px){
+ #root .gyr-f-spd,#root .gyr-hp-text [data-role=shieldNum]{display:none}
+ #root .gyr-fighter .gyr-status-row{min-height:12px}
+ #root .gyr-team-col .gyr-fighter{gap:4px;padding:4px}
+}
+@media(max-width:799px){
+ #root .gyr-root .gyr-stage{min-height:480px;background-size:cover}
+ #root .gyr-root .gyr-center-vista{top:4px;left:1%;width:98%}
+ #root .gyr-clash-ribbon{padding:3px;background:#152521dd}
+ #root .gyr-clash-title{font-size:14px;letter-spacing:0}
+ #root .gyr-clash-sub{font-size:11px;line-height:1.35;margin-top:2px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ #root .gyr-clash-head{gap:3px}
+ #root .gyr-clash-head .gyr-clash-book{width:21px;height:21px}
+ #root .gyr-clash-tags{display:none}
+ #root .gyr-root .gyr-team-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;top:69px;width:48.5%;transform:none}
+ #root .gyr-root .gyr-team-banner,#root .gyr-status-row,#root .gyr-fighter .gyr-slot-badge{display:none}
+ #root .gyr-team-col .gyr-fighter{gap:2px;padding:2px}
+ #root .gyr-root .gyr-portrait-frame{width:clamp(24px,7.3vw,36px);height:auto}
+ #root .gyr-root .gyr-f-name{font-size:12px;letter-spacing:0}
+ #root .gyr-f-body{gap:1px}
+ #root .gyr-hp-track{height:10px}
+ #root .gyr-hp-text{font-size:9px;line-height:10px;justify-content:center}
+ #root .gyr-dock .gyr-speed-btn{min-width:29px;padding:0 6px}
+}
+@media(max-width:362px){
+ #root .gyr-dock .gyr-speed-btn{min-width:24px;padding:0 3px}
+ #root .gyr-dock .gyr-btn{padding-inline:6px}
+ #root .gyr-hp-text{display:none}
+}
+
+#root .gyr-status-row .gyr-tag-armor{color:#ffc09b;background:#69230b}
+#root .gyr-status-row .gyr-tag-poison{color:#fadeff;background:#522858}
+#root .gyr-status-row .gyr-tag-seal{color:#cfebff;background:#26365e}
+#root .gyr-status-row .gyr-guard-value{display:none;color:#ffde8c}
+#root .gyr-dock .gyr-speed-btn:not(.is-active){background:#163a35;color:#fff1ce}
+#root .gyr-dock .gyr-speed-btn:hover{background:#385952;color:white}
+@media(min-width:800px) and (max-width:1090px){
+ #root .gyr-status-row .gyr-guard-value{display:inline-flex}
+}
+@media(max-width:799px){
+ #root .gyr-status-row{display:flex;position:absolute;top:0;right:0;pointer-events:none;min-height:0!important}
+ #root .is-right .gyr-status-row{right:auto;left:0}
+ #root .gyr-status-row .gyr-tag{display:none}
+ #root .gyr-status-row .gyr-tag:first-child{display:inline-flex;padding:1px 2px;font:9px/1.05 "Microsoft YaHei",sans-serif;letter-spacing:0;background:#141f21;color:#ffebb5}
+ #root .gyr-team-col .gyr-hp-text{white-space:nowrap}
+ #root .gyr-header{gap:4px;padding:6px 8px}
+ #root .gyr-header-actions .gyr-btn{min-height:29px;font-size:12px}
+ #root .gyr-team-col .gyr-fighter.is-right .gyr-f-top{justify-content:flex-end}
+}
+
+@media(max-width:799px) and (max-height:675px){
+ #root .gyr-root .gyr-stage{min-height:440px}
+ #root .gyr-root .gyr-dock{gap:4px;padding-block:5px}
+}

@@ -1,0 +1,175 @@
+{
+  "rulesVersion": "p1.0.1",
+  "initial": {
+    "day": 1,
+    "location": "N07",
+    "afterFerry": [
+      "H02",
+      "H03",
+      "H01",
+      "H04"
+    ],
+    "initialBooks": [
+      "S01",
+      "S02",
+      "S04",
+      "S05"
+    ],
+    "bookLevel": 1
+  },
+  "rewards": {
+    "E00": 15,
+    "E01": 30,
+    "E02": 30,
+    "E03": 30,
+    "E04": 30,
+    "E05": 30,
+    "E06": 30,
+    "E07": 30,
+    "E08": 15,
+    "E09": 60,
+    "E10": 30,
+    "reunion": 30
+  },
+  "bookDrops": {
+    "E00": [
+      "S09",
+      "S25",
+      "S26"
+    ],
+    "E01": [
+      "S07",
+      "S17",
+      "S29",
+      "S38"
+    ],
+    "E02": [
+      "S10",
+      "S20",
+      "S32"
+    ],
+    "E03": [
+      "S08",
+      "S22",
+      "S36"
+    ],
+    "E04": [
+      "S13",
+      "S18",
+      "S27",
+      "S35"
+    ],
+    "E05": [
+      "S06",
+      "S12",
+      "S15",
+      "S30"
+    ],
+    "E06": [
+      "S14",
+      "S21",
+      "S28",
+      "S37"
+    ],
+    "E07": [
+      "S11",
+      "S23",
+      "S34",
+      "S40"
+    ],
+    "E09": [
+      "S16",
+      "S24",
+      "S31",
+      "S39"
+    ],
+    "reunion": [
+      "S03",
+      "S19",
+      "S33"
+    ]
+  },
+  "invite": {
+    "E01": "H08",
+    "E03": "H10",
+    "E04": "H06",
+    "E05": "H07",
+    "E06": "H09",
+    "E07": "H11",
+    "E10": "H12",
+    "reunion": "H05"
+  },
+  "reunion": {
+    "person": "H05",
+    "visitDay": 2,
+    "optionalDay": 3,
+    "preview": "E11",
+    "learnDay": 4,
+    "inviteDay": 6,
+    "branches": {
+      "guard": [
+        "N03",
+        "H06",
+        "S33",
+        "E12"
+      ],
+      "armor": [
+        "N03",
+        "H06",
+        "S13",
+        "E16"
+      ],
+      "quick": [
+        "N01",
+        "H09",
+        "S21",
+        "E17"
+      ]
+    }
+  },
+  "fort": {
+    "unlockCount": 2,
+    "unlockFrom": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "guard": "E08",
+    "boss": "E09",
+    "revisit": "E10",
+    "denyReinforcement": {
+      "cell": "S",
+      "removeSlot": 4
+    },
+    "evidence": [
+      {
+        "cell": "T",
+        "slot": 1,
+        "remove": "S39",
+        "ending": "public"
+      },
+      {
+        "cell": "M",
+        "slot": 3,
+        "remove": "S32",
+        "ending": "truce"
+      },
+      {
+        "cell": "R",
+        "teamShield": 60,
+        "ending": "escort"
+      }
+    ],
+    "defaultEnding": "court"
+  },
+  "study": {
+    "perLevel": 5,
+    "maxLevel": 10,
+    "traitCost": 30,
+    "firstWinsNeeded": 3
+  }
+}

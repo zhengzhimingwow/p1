@@ -1,0 +1,88 @@
+{
+  "player": [
+    [
+      "H02",
+      600,
+      "S04"
+    ],
+    [
+      "H03",
+      150,
+      "S05"
+    ],
+    [
+      "H01",
+      480,
+      "S01"
+    ]
+  ],
+  "enemy": [
+    [
+      "H05",
+      180,
+      "S03"
+    ]
+  ],
+  "tests": [
+    {
+      "id": "preview",
+      "equipTo": null,
+      "book": null,
+      "expectedHP": [
+        600,
+        0,
+        480,
+        180
+      ],
+      "win": false
+    },
+    {
+      "id": "guard",
+      "equipTo": "H02",
+      "book": "S25",
+      "expectedHP": [
+        450,
+        150,
+        480,
+        0
+      ],
+      "win": true
+    },
+    {
+      "id": "armor",
+      "equipTo": "H03",
+      "book": "S09",
+      "expectedHP": [
+        600,
+        24,
+        480,
+        180
+      ],
+      "win": true
+    },
+    {
+      "id": "quick",
+      "equipTo": "H01",
+      "book": "S26",
+      "expectedHP": [
+        600,
+        150,
+        480,
+        0
+      ],
+      "win": true
+    },
+    {
+      "id": "negative",
+      "equipTo": "H02",
+      "book": "S26",
+      "expectedHP": [
+        600,
+        0,
+        480,
+        10
+      ],
+      "win": false
+    }
+  ]
+}

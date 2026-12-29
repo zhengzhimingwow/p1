@@ -1,0 +1,402 @@
+[
+  {
+    "id": "S01",
+    "name": "折柳剑",
+    "effect": "主动打首位两段各75%",
+    "variant": "两段改为三段各56%",
+    "source": "开局",
+    "type": "套路",
+    "tile": 0,
+    "sourceId": "start"
+  },
+  {
+    "id": "S02",
+    "name": "横江刀",
+    "effect": "主动打首位及其后首个存活者各95%",
+    "variant": "只打首位165%",
+    "source": "开局",
+    "type": "套路",
+    "tile": 1,
+    "sourceId": "start"
+  },
+  {
+    "id": "S03",
+    "name": "飞燕刺",
+    "effect": "锁定最低血敌人，主动三段各100%",
+    "variant": "三段各85%，忽略10防御",
+    "source": "再会",
+    "type": "套路",
+    "tile": 2,
+    "sourceId": "reunion"
+  },
+  {
+    "id": "S04",
+    "name": "磐石拳",
+    "effect": "主动打首位115%，自身得60护盾",
+    "variant": "伤害90%，改为给最低血友方80护盾",
+    "source": "开局",
+    "type": "套路",
+    "tile": 3,
+    "sourceId": "start"
+  },
+  {
+    "id": "S05",
+    "name": "问脉针",
+    "effect": "主动打首位95%，治疗最低血友方100%",
+    "variant": "改为只治疗最低两人各110%",
+    "source": "开局",
+    "type": "套路",
+    "tile": 4,
+    "sourceId": "start"
+  },
+  {
+    "id": "S06",
+    "name": "青蛇手",
+    "effect": "主动打首位105%，命中后施毒2层",
+    "variant": "打最低两人各65%，命中后各施毒1层",
+    "source": "药庐",
+    "type": "套路",
+    "tile": 5,
+    "sourceId": "N06"
+  },
+  {
+    "id": "S07",
+    "name": "清商引",
+    "effect": "主动攻击最快敌人100%，净化最低血友方全部毒",
+    "variant": "伤害降为70%，改为全队各清1层毒",
+    "source": "镇擂",
+    "type": "套路",
+    "tile": 6,
+    "sourceId": "N05"
+  },
+  {
+    "id": "S08",
+    "name": "断桅棍",
+    "effect": "主动攻击最高攻敌人130%，命中后破甲12",
+    "variant": "伤害升至155%，破甲降为6",
+    "source": "芦荡",
+    "type": "套路",
+    "tile": 7,
+    "sourceId": "N08"
+  },
+  {
+    "id": "S09",
+    "name": "铁布衫",
+    "effect": "直接受伤减40%",
+    "variant": "改为所有物理受伤减22%",
+    "source": "渡口",
+    "type": "内功",
+    "tile": 8,
+    "sourceId": "N07"
+  },
+  {
+    "id": "S10",
+    "name": "归元经",
+    "effect": "自己每次物理伤害的30%转为自疗",
+    "variant": "只吸反应伤害的55%",
+    "source": "林道",
+    "type": "内功",
+    "tile": 9,
+    "sourceId": "N04"
+  },
+  {
+    "id": "S11",
+    "name": "叠浪功",
+    "effect": "主动命中后本轮后续主动伤害加10%，最多3层",
+    "variant": "改为每轮第一段主动伤害加25%",
+    "source": "水寨",
+    "type": "内功",
+    "tile": 10,
+    "sourceId": "N09"
+  },
+  {
+    "id": "S12",
+    "name": "素心经",
+    "effect": "施加治疗量加35%",
+    "variant": "改为治疗低于半血者加60%",
+    "source": "药庐",
+    "type": "内功",
+    "tile": 11,
+    "sourceId": "N06"
+  },
+  {
+    "id": "S13",
+    "name": "铜人功",
+    "effect": "每轮开始自身得75护盾",
+    "variant": "改为开战时得200护盾",
+    "source": "古寺",
+    "type": "内功",
+    "tile": 12,
+    "sourceId": "N03"
+  },
+  {
+    "id": "S14",
+    "name": "养锋诀",
+    "effect": "普攻命中后，下次套路首段加50%，用后清除，不叠加",
+    "variant": "普攻加40%，取消蓄力",
+    "source": "剑院",
+    "type": "内功",
+    "tile": 13,
+    "sourceId": "N01"
+  },
+  {
+    "id": "S15",
+    "name": "化瘀经",
+    "effect": "自己行动前清除自身2层毒",
+    "variant": "改为轮初全队最重中毒者清1层",
+    "source": "药庐",
+    "type": "内功",
+    "tile": 14,
+    "sourceId": "N06"
+  },
+  {
+    "id": "S16",
+    "name": "燃薪法",
+    "effect": "自己行动前扣当前生命10%，本次主动伤害加28%",
+    "variant": "扣5%，增伤16%",
+    "source": "山寨",
+    "type": "内功",
+    "tile": 15,
+    "sourceId": "N02"
+  },
+  {
+    "id": "S17",
+    "name": "掠影步",
+    "effect": "常驻速度加12",
+    "variant": "速度加22，防御减8",
+    "source": "镇擂",
+    "type": "轻功",
+    "tile": 16,
+    "sourceId": "N05"
+  },
+  {
+    "id": "S18",
+    "name": "沉桩",
+    "effect": "常驻速度减15，防御加10",
+    "variant": "速度减25，防御加14",
+    "source": "古寺",
+    "type": "轻功",
+    "tile": 17,
+    "sourceId": "N03"
+  },
+  {
+    "id": "S19",
+    "name": "雁回身",
+    "effect": "每轮第一次反击伤害加35%",
+    "variant": "每次反击加15%",
+    "source": "再会",
+    "type": "轻功",
+    "tile": 18,
+    "sourceId": "reunion"
+  },
+  {
+    "id": "S20",
+    "name": "穿林步",
+    "effect": "首次主动攻击优先选最快敌人",
+    "variant": "改选最慢敌人",
+    "source": "林道",
+    "type": "轻功",
+    "tile": 19,
+    "sourceId": "N04"
+  },
+  {
+    "id": "S21",
+    "name": "折梅步",
+    "effect": "开战时给自己80护盾",
+    "variant": "改为第2轮开始得135护盾",
+    "source": "剑院",
+    "type": "轻功",
+    "tile": 20,
+    "sourceId": "N01"
+  },
+  {
+    "id": "S22",
+    "name": "踏浪行",
+    "effect": "奇数轮速度加18",
+    "variant": "偶数轮速度加30",
+    "source": "芦荡",
+    "type": "轻功",
+    "tile": 21,
+    "sourceId": "N08"
+  },
+  {
+    "id": "S23",
+    "name": "避锋步",
+    "effect": "每轮被首段主动攻击时减伤30%",
+    "variant": "改为被当轮第三段主动攻击时减伤70%",
+    "source": "水寨",
+    "type": "轻功",
+    "tile": 22,
+    "sourceId": "N09"
+  },
+  {
+    "id": "S24",
+    "name": "浮萍渡",
+    "effect": "常驻免疫破甲",
+    "variant": "改为免疫封脉",
+    "source": "山寨",
+    "type": "轻功",
+    "tile": 23,
+    "sourceId": "N02"
+  },
+  {
+    "id": "S25",
+    "name": "舍身诀",
+    "effect": "代替开段时最低血的其他友军承受单体主动攻击，自己必须高于半血",
+    "variant": "改护最高攻击的其他友军，无血量条件",
+    "source": "渡口",
+    "type": "秘技",
+    "tile": 24,
+    "sourceId": "N07"
+  },
+  {
+    "id": "S26",
+    "name": "破军刀法",
+    "effect": "开战时先制攻击最低血敌人200%，一次",
+    "variant": "改打最高攻击敌人175%",
+    "source": "渡口",
+    "type": "秘技",
+    "tile": 25,
+    "sourceId": "N07"
+  },
+  {
+    "id": "S27",
+    "name": "借劲还击",
+    "effect": "受直接攻击存活后反击65%，每轮1次，有反击天赋则改为反击加20%",
+    "variant": "反击45%每轮2次，有反击天赋则改为首次反击加35%",
+    "source": "古寺",
+    "type": "秘技",
+    "tile": 26,
+    "sourceId": "N03"
+  },
+  {
+    "id": "S28",
+    "name": "追风",
+    "effect": "每轮队友首次普攻后追击同一目标55%",
+    "variant": "改为首次套路结束后追击首目标45%",
+    "source": "剑院",
+    "type": "秘技",
+    "tile": 27,
+    "sourceId": "N01"
+  },
+  {
+    "id": "S29",
+    "name": "金疮散",
+    "effect": "轮末治疗最低血友方55%",
+    "variant": "改为轮末自身恢复85%",
+    "source": "镇擂",
+    "type": "秘技",
+    "tile": 28,
+    "sourceId": "N05"
+  },
+  {
+    "id": "S30",
+    "name": "封脉指",
+    "effect": "每轮首次主动命中后施加封脉，受疗减半",
+    "variant": "改为仅首轮首击封脉，受疗减80%",
+    "source": "药庐",
+    "type": "秘技",
+    "tile": 29,
+    "sourceId": "N06"
+  },
+  {
+    "id": "S31",
+    "name": "破罡",
+    "effect": "直接攻击有盾者增伤45%",
+    "variant": "改为首次主动攻击前移除目标至多90护盾",
+    "source": "山寨",
+    "type": "秘技",
+    "tile": 30,
+    "sourceId": "N02"
+  },
+  {
+    "id": "S32",
+    "name": "淬刃",
+    "effect": "每轮首次主动命中后施毒1层",
+    "variant": "改为每轮首次反击命中后施毒2层",
+    "source": "林道",
+    "type": "秘技",
+    "tile": 31,
+    "sourceId": "N04"
+  },
+  {
+    "id": "S33",
+    "name": "截流",
+    "effect": "受到反击伤害减50%",
+    "variant": "改为受到追击伤害减70%",
+    "source": "再会",
+    "type": "秘技",
+    "tile": 32,
+    "sourceId": "reunion"
+  },
+  {
+    "id": "S34",
+    "name": "解围",
+    "effect": "每轮自己行动后净化最低血友方的封脉与破甲",
+    "variant": "改为行动前净化自己全部负面状态",
+    "source": "水寨",
+    "type": "秘技",
+    "tile": 33,
+    "sourceId": "N09"
+  },
+  {
+    "id": "S35",
+    "name": "固守",
+    "effect": "每轮结束给最低血友方45护盾",
+    "variant": "改为轮初给首位友方40护盾",
+    "source": "古寺",
+    "type": "秘技",
+    "tile": 34,
+    "sourceId": "N03"
+  },
+  {
+    "id": "S36",
+    "name": "鸣镝",
+    "effect": "开战时给最快敌人施加破甲15",
+    "variant": "改为开战给最高防敌人破甲20",
+    "source": "芦荡",
+    "type": "秘技",
+    "tile": 35,
+    "sourceId": "N08"
+  },
+  {
+    "id": "S37",
+    "name": "藏锋",
+    "effect": "首轮自己不普攻也不放套路，第二轮主动伤害加80%",
+    "variant": "改为第二轮休整，第三轮主动伤害加100%",
+    "source": "剑院",
+    "type": "秘技",
+    "tile": 36,
+    "sourceId": "N01"
+  },
+  {
+    "id": "S38",
+    "name": "济众",
+    "effect": "每场首次治疗额外为其余存活友方各恢复45点",
+    "variant": "改为首次治疗前先为目标清毒",
+    "source": "镇擂",
+    "type": "秘技",
+    "tile": 37,
+    "sourceId": "N05"
+  },
+  {
+    "id": "S39",
+    "name": "破釜",
+    "effect": "每场首次受致死伤害时保留1血",
+    "variant": "改为开战时自身得145护盾",
+    "source": "山寨",
+    "type": "秘技",
+    "tile": 38,
+    "sourceId": "N02"
+  },
+  {
+    "id": "S40",
+    "name": "同舟",
+    "effect": "开战时为其余友方各加45护盾",
+    "variant": "改为开战时为最低血友方加120护盾",
+    "source": "水寨",
+    "type": "秘技",
+    "tile": 39,
+    "sourceId": "N09"
+  }
+]
